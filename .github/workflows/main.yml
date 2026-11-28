@@ -29,3 +29,4 @@ jobs:
           CHAOXING_PASSWORD: ${{ secrets.CHAOXING_PASSWORD }}
           CHAOXING_COURSE_LIST: ${{ secrets.CHAOXING_COURSE_LIST }}
         run: python main.py -u "$CHAOXING_USERNAME" -p "$CHAOXING_PASSWORD" -l "$CHAOXING_COURSE_LIST"
+     run: python main.py -u "17805137366" -p "cyy20080620" -l "courseid=269006871&clazzid=159793603&cpi=581093017&enc=09e6e94aef49ac9c0748be665ae85c07&t=1795841307987&pageHeader=1&v=2&hideHead=0"
